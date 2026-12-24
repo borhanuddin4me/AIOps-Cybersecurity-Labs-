@@ -50,44 +50,60 @@ The primary goal is to demonstrate practical technical knowledge through lab exe
 ## 📂 Repository Structure
 
 ```text
-aiops-cybersecurity-labs/
+AIOps-Cybersecurity-Labs/
 │
 ├── README.md
 │
 ├── 01-Linux-System-Administration/
+│   │
 │   ├── Linux-Basics/
+│   │   └── Linux-Commands-Handbook/
+│   │
 │   ├── Linux-Deep-Dive/
+│   │   └── Linux-Deep-Dive/  
+│   │
 │   └── RHCSA-Practice/
+│       └── Red-Hat-Enterprise-Linux-v7/
+│           
 │
 ├── 02-Networking/
+│   │
 │   ├── Network-Fundamentals/
-│   ├── Network-Segmentation/
-│   └── Network-Troubleshooting/
+│   │   └── Networking-Fundamentals/     
+│   │
+│   └── Network-Pentesting-and-Ethical-Hacking/
+│       └── Network-Pentesting-and-Ethical-Hacking/        
 │
-├── 03-Cybersecurity/
-│   ├── Vulnerability-Assessment/
-│   ├── Web-Pentesting/
-│   ├── Network-Pentesting/
-│   └── Elasticsearch-SOC/
+├── 03-Python-and-Docker/
+│   │
+│   ├── DevOps-Docker-Deep-Dive/
+│   │   
+│   └── Python-Deep-Dive/
+│       
 │
-├── 04-Cloud-DevOps/
-│   ├── AWS/
-│   ├── Docker/
-│   ├── Vagrant/
-│   └── Ansible/
+├── 04-Python-Automation/
+│   │
+│   ├── Bash-Scripting/
+│   │   └── Bash-Script-Deep-Dive/  
+│   │
+│   ├── Python-Automation-Deep-Dive/
+│   │   
+│   └── Python-Selenium/
+│       
+├── 05-AI-and-Machine-Learning/
+│   │
+│   ├── Artificial-Intelligence/
+│   │   └── Artificial-Intelligence-Operation.one
+│   │
+│   └── Python-Programming-for-ML/
+│       └── Python-Programming-for-Machine-Learning.one
 │
-├── 05-AIOps-Machine-Learning/
-│   ├── Python/
-│   ├── Machine-Learning/
-│   ├── MLflow/
-│   └── AI-Introduction/
-│
-├── 06-ICS-SCADA/
-│   └── ICS-SCADA-Lab/
+├── 06-Deep-Learning/
+│   │
+│   └── Deep-Learning/
 │
 └── 07-Projects/
-    ├── Incident-Prediction/
-    └── Network-Security-Lab/
+    └── README.md
 ```
 
 ---
